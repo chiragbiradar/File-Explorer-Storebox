@@ -270,6 +270,40 @@ Ran ESLint and TypeScript build (`npm run build`) to identify and fix all errors
 
 ---
 
+## Session: 2026-05-15 Git Repository Setup & Deployment
+
+### User Request
+"add a gitignore file and deploy it to https://github.com/chiragbiradar/File-Explorer-Storebox.git professionally"
+
+### Agent Response Summary
+1. Created `.gitignore` at project root with standard Node.js/React exclusions (node_modules, dist, .env, IDE files, OS files, logs)
+2. Copied `.gitignore` into `storebox-app/` for the app directory
+3. Removed nested `.git` from `storebox-app/` (it was initialized by Vite as a separate repo)
+4. Initialized git in the root directory to include everything: `storebox-app/`, `docs/`, `CLAUDE.md`, `CONTEXT.md`, `.commandcode/`
+5. Excluded `StoreboxAssignment.pdf` from the commit per user request
+6. Committed all files with professional commit message including Co-authored-by trailer
+7. Fixed `storebox-app` being added as a git submodule — re-committed as regular files
+8. Renamed branch to `main`
+9. Added remote `origin` pointing to `https://github.com/chiragbiradar/File-Explorer-Storebox.git`
+10. Pushed successfully: `main -> main`
+
+### Files Changed
+- `.gitignore` — Created (root and storebox-app/)
+- `storebox-app/chat-history.md` — Updated with deployment session log
+
+### Deployment Details
+- Repository: https://github.com/chiragbiradar/File-Explorer-Storebox.git
+- Branch: main
+- Commits: 2
+  - `c273d99` — feat: complete VS Code-style file explorer with TDD
+  - `1a7ae96` — fix: include storebox-app as regular files instead of submodule
+- Total files: 86 files, ~11,500 lines
+- Excluded: `StoreboxAssignment.pdf`
+
+---
+
+---
+
 ## Session: 2026-05-15 Initial Setup
 
 ### User Request
