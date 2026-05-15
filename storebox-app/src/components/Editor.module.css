@@ -1,0 +1,57 @@
+.editor {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.editorEmpty {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.editorHeader {
+  padding: 8px 16px;
+  background-color: #1e1e1e;
+  border-bottom: 1px solid #2d2d30;
+  font-size: 12px;
+  color: #cccccc;
+}
+
+.editorFilename {
+  font-weight: 500;
+}
+
+.editorTextarea {
+  flex: 1;
+  width: 100%;
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  border: none;
+  outline: none;
+  padding: 16px;
+  font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+  font-size: 14px;
+  line-height: 1.5;
+  resize: none;
+  tab-size: 2;
+}
+
+.welcomeScreen {
+  text-align: center;
+  color: #858585;
+}
+
+.welcomeScreen h1 {
+  font-size: 24px;
+  margin-bottom: 16px;
+  color: #cccccc;
+  font-weight: 300;
+}
+
+.welcomeScreen p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}

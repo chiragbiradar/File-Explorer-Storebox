@@ -1,0 +1,89 @@
+.tabBar {
+  display: flex;
+  background-color: #2d2d30;
+  border-bottom: 1px solid #1e1e1e;
+  overflow-x: auto;
+  flex-shrink: 0;
+}
+
+.tab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  font-size: 12px;
+  color: #969696;
+  cursor: pointer;
+  border-right: 1px solid #1e1e1e;
+  transition: background-color 0.15s;
+  white-space: nowrap;
+  min-width: 0;
+}
+
+.tab:hover {
+  background-color: #2a2d2e;
+}
+
+.tab.active {
+  background-color: #1e1e1e;
+  color: #ffffff;
+  border-top: 1px solid #007acc;
+}
+
+.tabPreview .tabName {
+  font-style: italic;
+}
+
+.tabName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tabPreviewIndicator {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background-color: #858585;
+  flex-shrink: 0;
+}
+
+.tabClose {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #858585;
+  display: inline-flex;
+  align-items: center;
+  padding: 2px;
+  border-radius: 3px;
+  opacity: 0;
+  transition: opacity 0.15s, background-color 0.15s;
+}
+
+.tab:hover .tabClose {
+  opacity: 1;
+}
+
+.tabClose:hover {
+  background-color: #c75450;
+  color: #ffffff;
+}
+
+/* Scrollbar styling */
+.tabBar::-webkit-scrollbar {
+  height: 10px;
+}
+
+.tabBar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.tabBar::-webkit-scrollbar-thumb {
+  background: #424242;
+  border-radius: 5px;
+}
+
+.tabBar::-webkit-scrollbar-thumb:hover {
+  background: #4f4f4f;
+}
